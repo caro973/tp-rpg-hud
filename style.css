@@ -1,3 +1,10 @@
+:root{
+    --theme-magic-color:#0388d1;
+    --theme-dark-bg:#1a237e;
+    --theme-scale-default:1;
+}
+
+
 .inventory-slot {
     width: 80px;
     height: 80px;
@@ -50,4 +57,21 @@
 }
 .spell-rune {
     will-change: transform;
+}
+
+.battle-layout {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+/* 3 colonnes égales */
+    gap:20px
+}
+.health-bar-fluid {
+background-color:var(--theme-magic-color);
+}
+
+.btn-game-action{
+    background-color:var(--theme-magic-color);
+}
+.log-box{
+    background-color: var(--theme-dark-bg) ;
 }
